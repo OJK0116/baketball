@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Basketball Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="topBar">
+
+<div class="quarters">
+
+<button onclick="setQuarter('Q1')">Q1</button>
+<button onclick="setQuarter('Q2')">Q2</button>
+<button onclick="setQuarter('Q3')">Q3</button>
+<button onclick="setQuarter('Q4')">Q4</button>
+<button onclick="setQuarter('OT')">OT</button>
+
+</div>
+
+<button class="pdfBtn" onclick="downloadPDF()">PDF</button>
+
+</div>
+
+
+<div class="layout">
+
+<div id="players" class="players"></div>
+
+
+<div class="centerArea">
+
+<img src="court.png" id="court">
+
+<canvas id="courtCanvas"></canvas>
+
+</div>
+
+
+<div class="actions">
+
+<button onclick="setAction('FT')">FT</button>
+
+<button onclick="setAction('2PT')">2PT</button>
+
+<button onclick="setAction('3PT')">3PT</button>
+
+<button onclick="setAction('TO')">TURNOVER</button>
+
+<button onclick="setAction('FOUL')">FOUL</button>
+
+<button onclick="undo()">UNDO</button>
+
+</div>
+
+
+</div>
+
+
+<div class="stats">
+
+<div>FG% <span id="fg">0</span>%</div>
+<div>FT% <span id="ft">0</span>%</div>
+<div>TO% <span id="to">0</span>%</div>
+
+</div>
+
+
+<div id="resultPopup" class="popup">
+
+<button onclick="setResult('made')">MADE</button>
+<button onclick="setResult('miss')">MISS</button>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
